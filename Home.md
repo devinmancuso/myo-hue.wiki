@@ -33,3 +33,4 @@ Welcome to the myo-hue wiki!
 * https://github.com/stolksdorf/myo.js/tree/master/experimental
 * http://www.developers.meethue.com/documentation/lights-api#11_get_all_lights
 * https://developer.thalmic.com/forums/topic/41/?page=1#post-275
+* https://github.com/bjohnso5/hue-hacking
