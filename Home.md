@@ -28,4 +28,8 @@ Welcome to the myo-hue wiki!
 
 * take what we know and create a single dashboard page where actions for the globe are performed on whichever globe currently has focus. 
 
-
+## Documents needed
+* https://www.npmjs.com/package/myo
+* https://github.com/stolksdorf/myo.js/tree/master/experimental
+* http://www.developers.meethue.com/documentation/lights-api#11_get_all_lights
+* https://developer.thalmic.com/forums/topic/41/?page=1#post-275
