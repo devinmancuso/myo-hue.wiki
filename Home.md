@@ -2,6 +2,8 @@ Welcome to the myo-hue wiki!
 
 #Plans:
 
+## V1 MHP (minimum hackable product)
+
 ### Template 1: Light selection landing page
 * 3 light objects - responsive row, use bootstrap
 * Wave left and right to alter focused object. Have a custom focus state
@@ -22,6 +24,8 @@ Welcome to the myo-hue wiki!
 * need different brightness level png line icons
 * need something to represent current colour
 
+## V2
 
+* take what we know and create a single dashboard page where actions for the globe are performed on whichever globe currently has focus. 
 
 
